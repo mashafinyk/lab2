@@ -1,0 +1,16 @@
+# Visual Studio cache
+.vs/
+
+# Build artifacts
+Debug/
+Release/
+x64/
+x86/
+
+# Personal VS settings and caches
+*.user
+*.suo
+*.ipch
+*.VC.db
+*.pdb
+*.ilk

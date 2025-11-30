@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "lab2\\x64\\Debug\\random_utils.obj",
+            "outputs": [
+                "lab2\\x64\\Debug\\random_utils.h_49588E052D5079A7.ifc.dt.module.json",
+                "lab2\\x64\\Debug\\random_utils.h_49588E052D5079A7.ifc.dt.d.json",
+                "lab2\\x64\\Debug\\random_utils.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "D:\\Документи\\прога\\lab2\\random_utils.h",
+                    "source-path": "d:\\документи\\прога\\lab2\\random_utils.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

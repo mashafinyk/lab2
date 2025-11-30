@@ -1,0 +1,9 @@
+﻿  Scanning sources for module dependencies...
+  random_utils.h
+  Compiling...
+  random_utils.h
+  main.cpp
+  random_utils.cpp
+  transform_ops.cpp
+  Generating Code...
+  lab2.vcxproj -> D:\Документи\прога\lab2\x64\Debug\lab2.exe

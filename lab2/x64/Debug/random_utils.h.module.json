@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "lab2\\x64\\Debug\\random_utils.h.obj",
+            "outputs": [
+                "D:\\Документи\\прога\\lab2\\lab2\\x64\\Debug\\vc143.pdb",
+                "lab2\\x64\\Debug\\",
+                "D:\\Документи\\прога\\lab2\\lab2\\x64\\Debug\\random_utils.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "random_utils.h",
+                    "source-path": "d:\\документи\\прога\\lab2\\random_utils.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
